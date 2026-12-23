@@ -75,6 +75,11 @@ def text_layer(el):
     col = COLORS.get(el.get("color", "ink"), INK)
     txt = el["text"]
     bbox = f.getbbox(txt)
+    maxw = W - 120 - (int(size * 1.1) if el.get("check") else 0)
+    while bbox[2] - bbox[0] > maxw and size > 30:  # réduit le texte trop large pour l'écran
+        size = int(size * 0.94)
+        f = font(F_SANS if el.get("font") == "sans" else F_HAND, size)
+        bbox = f.getbbox(txt)
     tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
     pad = 30
     lw, lh = tw + 2 * pad, th + 2 * pad
@@ -288,7 +293,24 @@ def music_track(total, seed):
 def main():
     spec_path, out_path = sys.argv[1], sys.argv[2]
     spec = json.load(open(spec_path, encoding="utf-8"))
-    scenes = [Scene(s) for s in spec["scenes"]]
+    scene_specs = list(spec["scenes"])
+    cov = spec.get("cover")
+    if cov:  # couverture : première image de la vidéo, que TikTok prend comme miniature
+        els = [
+            {"text": cov.get("etiquette", "Méthode en 30 secondes"), "font": "sans", "size": 44,
+             "color": "green", "y": 420, "write": False, "d": 0},
+            {"text": cov["haut"], "size": cov.get("taille_haut", 100), "y": 640, "write": False, "d": 0},
+            {"text": cov["bas"], "size": cov.get("taille_bas", 140), "color": "orange", "y": 860,
+             "write": False, "d": 0, "highlight": "sun"},
+        ]
+        if cov.get("exemple"):
+            els.append({"text": cov["exemple"], "size": 140, "y": 1110, "write": False, "d": 0})
+        if cov.get("niveau"):
+            els.append({"text": cov["niveau"], "font": "sans", "size": 54, "color": "ink",
+                        "y": 1330 if cov.get("exemple") else 1120,
+                        "write": False, "d": 0, "box": True})
+        scene_specs.insert(0, {"duration": float(cov.get("duree", 0.7)), "fade_in": 0, "elements": els})
+    scenes = [Scene(s) for s in scene_specs]
     if "--stills" in sys.argv:
         ts = [float(v) for v in sys.argv[sys.argv.index("--stills") + 1].split(",")]
         for k, t in enumerate(ts):

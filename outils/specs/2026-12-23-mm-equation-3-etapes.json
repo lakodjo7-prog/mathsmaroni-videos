@@ -230,5 +230,11 @@
     }
    ]
   }
- ]
+ ],
+ "cover": {
+  "haut": "Une équation te bloque ?",
+  "bas": "3 étapes, c'est tout !",
+  "niveau": "4e – 3e",
+  "exemple": "3x + 5 = 20"
+ }
 }
