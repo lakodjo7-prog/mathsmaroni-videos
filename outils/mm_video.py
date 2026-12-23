@@ -234,6 +234,57 @@ def pencil_audio(scenes, total):
     out = np.clip(out, -1, 1)
     return (out * 32767).astype(np.int16)
 
+# ---------- musique de fond (composée ici, libre de droits) ----------
+PROGRESSIONS = [  # accords en demi-tons au-dessus de la tonique
+    [[0, 4, 7, 11], [9, 12, 16, 19], [5, 9, 12, 16], [7, 11, 14, 17]],   # Imaj7 vi IVmaj7 V
+    [[0, 4, 7, 14], [5, 9, 12, 16], [9, 12, 16, 19], [7, 11, 14, 19]],   # I IV vi V
+    [[2, 5, 9, 12], [7, 11, 14, 17], [0, 4, 7, 11], [9, 12, 16, 19]],    # ii V I vi
+]
+
+def _note(freq, dur, kind="pad"):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    if kind == "pad":
+        w = (np.sin(2 * np.pi * freq * t) + 0.3 * np.sin(2 * np.pi * 2 * freq * t)
+             + 0.1 * np.sin(2 * np.pi * 3 * freq * t))
+        env = np.minimum(1, t / 0.35) * np.minimum(1, (dur - t) / 0.5)
+        return w * np.clip(env, 0, 1)
+    # pincé (type marimba douce)
+    w = np.sin(2 * np.pi * freq * t) + 0.25 * np.sin(2 * np.pi * 4 * freq * t) * np.exp(-t * 18)
+    return w * np.exp(-t * 4.5) * np.minimum(1, t / 0.005)
+
+def music_track(total, seed):
+    rng = np.random.default_rng(seed)
+    prog = PROGRESSIONS[seed % len(PROGRESSIONS)]
+    root = 220.0 * 2 ** ((seed % 5 - 2) / 12)      # autour de La 3
+    bpm = 84 + (seed % 3) * 6
+    beat = 60 / bpm
+    bar = 4 * beat
+    out = np.zeros(int((total + 2) * SR))
+    t0, k = 0.0, 0
+    while t0 < total:
+        ch = prog[k % len(prog)]
+        for s in ch[:3]:                            # nappe
+            f = root * 2 ** (s / 12)
+            seg = _note(f, bar + 0.4) * 0.10
+            i = int(t0 * SR); out[i:i + len(seg)] += seg[: len(out) - i]
+        bass = _note(root / 2 * 2 ** (ch[0] / 12), bar, "pad") * 0.12
+        i = int(t0 * SR); out[i:i + len(bass)] += bass[: len(out) - i]
+        pattern = [0, 2, 1, 3, 2, 1, 3, 2]          # arpège en croches
+        for j in range(8):
+            if rng.random() < 0.15:
+                continue
+            s = ch[pattern[j]] + 12
+            seg = _note(root * 2 ** (s / 12), beat * 1.5, "pluck") * 0.09
+            i = int((t0 + j * beat / 2) * SR); out[i:i + len(seg)] += seg[: len(out) - i]
+        t0 += bar; k += 1
+    out = out[: int(total * SR)]
+    # fondu d'entrée et de sortie
+    n = len(out); tt = np.arange(n) / SR
+    out *= np.clip(np.minimum(tt / 1.5, (total - tt) / 2.0), 0, 1)
+    out /= np.abs(out).max() + 1e-9
+    return out
+
 def main():
     spec_path, out_path = sys.argv[1], sys.argv[2]
     spec = json.load(open(spec_path, encoding="utf-8"))
@@ -261,7 +312,13 @@ def main():
     wav = os.path.join(work, "audio.wav")
     with wave.open(wav, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
-        w.writeframes(pencil_audio(scenes, total).tobytes())
+        mix = pencil_audio(scenes, total).astype(np.float64) / 32767
+        if spec.get("music", True):
+            seed = sum(ord(c) for c in spec.get("title", "Maths Maroni"))
+            mus = music_track(total, seed)
+            mix[: len(mus)] += float(spec.get("music_level", 0.16)) * mus[: len(mix)]
+        mix = np.clip(mix, -1, 1)
+        w.writeframes((mix * 32767).astype(np.int16).tobytes())
     silent = os.path.join(work, "video.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i",
                     os.path.join(work, "list.txt"), "-c", "copy", silent], check=True)
