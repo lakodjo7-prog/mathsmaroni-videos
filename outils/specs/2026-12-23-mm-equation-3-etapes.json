@@ -1,0 +1,234 @@
+{
+ "title": "Résoudre une équation en 3 étapes",
+ "scenes": [
+  {
+   "duration": 4.5,
+   "subtitle": "Une équation te bloque ? Voici la méthode en 30 secondes.",
+   "elements": [
+    {
+     "text": "Résoudre une équation",
+     "size": 92,
+     "y": 470,
+     "t": 0.2,
+     "d": 1.2
+    },
+    {
+     "text": "en 3 étapes",
+     "size": 110,
+     "color": "orange",
+     "y": 620,
+     "t": 1.4,
+     "d": 0.8,
+     "underline": true
+    },
+    {
+     "text": "3x + 5 = 20",
+     "size": 150,
+     "y": 1000,
+     "t": 2.4,
+     "d": 1.4,
+     "highlight": "sun"
+    },
+    {
+     "text": "Niveau 4e / 3e",
+     "font": "sans",
+     "size": 40,
+     "color": "green",
+     "y": 1240,
+     "t": 3.2,
+     "d": 0.4,
+     "write": false
+    }
+   ]
+  },
+  {
+   "duration": 6.0,
+   "subtitle": "Étape 1 : on enlève 5 des deux côtés.",
+   "elements": [
+    {
+     "text": "Étape 1",
+     "size": 90,
+     "color": "orange",
+     "y": 420,
+     "t": 0.1,
+     "d": 0.6,
+     "underline": true
+    },
+    {
+     "text": "On enlève 5 des deux côtés",
+     "size": 66,
+     "y": 580,
+     "t": 0.8,
+     "d": 1.4
+    },
+    {
+     "text": "3x + 5 − 5 = 20 − 5",
+     "size": 94,
+     "y": 820,
+     "t": 2.3,
+     "d": 1.6
+    },
+    {
+     "text": "3x = 15",
+     "size": 140,
+     "color": "green",
+     "y": 1100,
+     "t": 4.1,
+     "d": 0.9
+    }
+   ]
+  },
+  {
+   "duration": 6.0,
+   "subtitle": "Étape 2 : on divise par 3 des deux côtés.",
+   "elements": [
+    {
+     "text": "Étape 2",
+     "size": 90,
+     "color": "orange",
+     "y": 420,
+     "t": 0.1,
+     "d": 0.6,
+     "underline": true
+    },
+    {
+     "text": "On divise par 3 des deux côtés",
+     "size": 66,
+     "y": 580,
+     "t": 0.8,
+     "d": 1.4
+    },
+    {
+     "text": "3x ÷ 3 = 15 ÷ 3",
+     "size": 110,
+     "y": 820,
+     "t": 2.3,
+     "d": 1.5
+    },
+    {
+     "text": "x = 5",
+     "size": 170,
+     "color": "red",
+     "y": 1110,
+     "t": 4.0,
+     "d": 0.8,
+     "box": true
+    }
+   ]
+  },
+  {
+   "duration": 6.0,
+   "subtitle": "Étape 3 : on vérifie toujours ! On remplace x par 5.",
+   "elements": [
+    {
+     "text": "Étape 3",
+     "size": 90,
+     "color": "orange",
+     "y": 420,
+     "t": 0.1,
+     "d": 0.6,
+     "underline": true
+    },
+    {
+     "text": "On vérifie : x = 5",
+     "size": 70,
+     "y": 580,
+     "t": 0.8,
+     "d": 1.2
+    },
+    {
+     "text": "3 × 5 + 5",
+     "size": 110,
+     "y": 800,
+     "t": 2.1,
+     "d": 1.0
+    },
+    {
+     "text": "= 15 + 5 = 20",
+     "size": 110,
+     "y": 980,
+     "t": 3.2,
+     "d": 1.1,
+     "check": true
+    },
+    {
+     "text": "C'est juste !",
+     "size": 90,
+     "color": "green",
+     "y": 1220,
+     "t": 4.6,
+     "d": 0.5,
+     "write": false,
+     "pop": true
+    }
+   ]
+  },
+  {
+   "duration": 6.0,
+   "style": "bilan",
+   "fade_in": 0.3,
+   "elements": [
+    {
+     "text": "Besoin d'aide en maths ?",
+     "size": 84,
+     "color": "white",
+     "y": 560,
+     "t": 0.2,
+     "d": 0.5,
+     "write": false,
+     "pop": true
+    },
+    {
+     "text": "BILAN GRATUIT",
+     "size": 130,
+     "color": "sun",
+     "y": 760,
+     "t": 0.8,
+     "d": 0.5,
+     "write": false,
+     "pop": true
+    },
+    {
+     "text": "30 minutes, sans engagement",
+     "font": "sans",
+     "size": 44,
+     "color": "white",
+     "y": 900,
+     "t": 1.2,
+     "d": 0.4,
+     "write": false
+    },
+    {
+     "text": "Saint-Laurent • Mana • visio",
+     "font": "sans",
+     "size": 48,
+     "color": "sun",
+     "y": 1040,
+     "t": 1.6,
+     "d": 0.4,
+     "write": false
+    },
+    {
+     "text": "Écris BILAN sur WhatsApp",
+     "size": 80,
+     "color": "white",
+     "y": 1240,
+     "t": 2.2,
+     "d": 0.5,
+     "write": false,
+     "pop": true
+    },
+    {
+     "text": "06 94 96 86 78",
+     "size": 110,
+     "color": "sun",
+     "y": 1390,
+     "t": 2.6,
+     "d": 0.5,
+     "write": false,
+     "pop": true
+    }
+   ]
+  }
+ ]
+}
