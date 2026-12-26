@@ -1,0 +1,241 @@
+{
+ "title": "Défi du week-end : 2027 est-il premier ?",
+ "cover": {
+  "etiquette": "Défi du week-end",
+  "haut": "Premier défi de l'année",
+  "bas": "2027 est-il premier ?",
+  "exemple": "",
+  "niveau": "Tous niveaux"
+ },
+ "scenes": [
+  {
+   "duration": 4.5,
+   "subtitle": "Bonne année ! Premier défi de 2027 : 2027 est-il un nombre premier ?",
+   "elements": [
+    {
+     "text": "Défi du week-end",
+     "size": 92,
+     "y": 450,
+     "t": 0.2,
+     "d": 1.0,
+     "color": "orange",
+     "underline": true
+    },
+    {
+     "text": "2027",
+     "size": 220,
+     "y": 760,
+     "t": 1.3,
+     "d": 0.9,
+     "highlight": "sun"
+    },
+    {
+     "text": "est-il un nombre premier ?",
+     "size": 84,
+     "y": 1000,
+     "t": 2.3,
+     "d": 1.2
+    },
+    {
+     "text": "Tous niveaux",
+     "size": 40,
+     "y": 1240,
+     "t": 3.4,
+     "d": 0.4,
+     "font": "sans",
+     "color": "green",
+     "write": false
+    }
+   ]
+  },
+  {
+   "duration": 6.0,
+   "subtitle": "Indice : 45 × 45 = 2025. Il suffit de tester les nombres premiers jusqu'à 43.",
+   "elements": [
+    {
+     "text": "Indice",
+     "size": 90,
+     "y": 420,
+     "t": 0.1,
+     "d": 0.6,
+     "color": "orange",
+     "underline": true
+    },
+    {
+     "text": "45 × 45 = 2025",
+     "size": 110,
+     "y": 640,
+     "t": 0.8,
+     "d": 1.2
+    },
+    {
+     "text": "On teste 2, 3, 5, 7… 43",
+     "size": 86,
+     "y": 860,
+     "t": 2.3,
+     "d": 1.4
+    },
+    {
+     "text": "Ça divise ? Pas premier !",
+     "size": 76,
+     "y": 1080,
+     "t": 4.0,
+     "d": 1.0,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "duration": 4.0,
+   "subtitle": "Ta réponse en commentaire, vite ! Réponse dans 3, 2, 1…",
+   "elements": [
+    {
+     "text": "Ta réponse ?",
+     "size": 120,
+     "y": 600,
+     "t": 0.1,
+     "d": 0.8,
+     "color": "orange"
+    },
+    {
+     "text": "3",
+     "size": 200,
+     "y": 900,
+     "t": 1.0,
+     "d": 0.2,
+     "write": false,
+     "pop": true,
+     "x": 220
+    },
+    {
+     "text": "2",
+     "size": 200,
+     "y": 900,
+     "t": 2.0,
+     "d": 0.2,
+     "color": "orange",
+     "write": false,
+     "pop": true,
+     "x": 450
+    },
+    {
+     "text": "1",
+     "size": 200,
+     "y": 900,
+     "t": 3.0,
+     "d": 0.2,
+     "color": "red",
+     "write": false,
+     "pop": true,
+     "x": 680
+    }
+   ]
+  },
+  {
+   "duration": 6.5,
+   "subtitle": "Oui ! Aucun nombre premier de 2 à 43 ne divise 2027 : 2027 est premier.",
+   "elements": [
+    {
+     "text": "Réponse",
+     "size": 90,
+     "y": 420,
+     "t": 0.1,
+     "d": 0.6,
+     "color": "orange",
+     "underline": true
+    },
+    {
+     "text": "OUI, 2027 est premier !",
+     "size": 96,
+     "y": 640,
+     "t": 0.8,
+     "d": 1.4,
+     "color": "red",
+     "box": true
+    },
+    {
+     "text": "Aucun diviseur de 2 à 43",
+     "size": 84,
+     "y": 880,
+     "t": 2.5,
+     "d": 1.2
+    },
+    {
+     "text": "et 46 × 46 = 2116 > 2027",
+     "size": 80,
+     "y": 1060,
+     "t": 3.9,
+     "d": 1.3,
+     "check": true
+    }
+   ]
+  },
+  {
+   "duration": 6.0,
+   "style": "bilan",
+   "fade_in": 0.3,
+   "elements": [
+    {
+     "text": "Besoin d'aide en maths ?",
+     "size": 84,
+     "color": "white",
+     "y": 560,
+     "t": 0.2,
+     "d": 0.5,
+     "write": false,
+     "pop": true
+    },
+    {
+     "text": "BILAN GRATUIT",
+     "size": 130,
+     "color": "sun",
+     "y": 760,
+     "t": 0.8,
+     "d": 0.5,
+     "write": false,
+     "pop": true
+    },
+    {
+     "text": "30 minutes, sans engagement",
+     "font": "sans",
+     "size": 44,
+     "color": "white",
+     "y": 900,
+     "t": 1.2,
+     "d": 0.4,
+     "write": false
+    },
+    {
+     "text": "Saint-Laurent • Mana • visio",
+     "font": "sans",
+     "size": 48,
+     "color": "sun",
+     "y": 1040,
+     "t": 1.6,
+     "d": 0.4,
+     "write": false
+    },
+    {
+     "text": "Écris BILAN sur WhatsApp",
+     "size": 80,
+     "color": "white",
+     "y": 1240,
+     "t": 2.2,
+     "d": 0.5,
+     "write": false,
+     "pop": true
+    },
+    {
+     "text": "06 94 96 86 78",
+     "size": 110,
+     "color": "sun",
+     "y": 1390,
+     "t": 2.6,
+     "d": 0.5,
+     "write": false,
+     "pop": true
+    }
+   ]
+  }
+ ]
+}

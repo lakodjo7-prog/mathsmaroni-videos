@@ -1,0 +1,232 @@
+{
+ "title": "Dériver un polynôme en 30 secondes",
+ "cover": {
+  "etiquette": "Méthode en 30 secondes",
+  "haut": "Dériver sans paniquer",
+  "bas": "terme par terme !",
+  "exemple": "f(x) = 3x² − 5x + 2",
+  "niveau": "1re"
+ },
+ "scenes": [
+  {
+   "duration": 4.5,
+   "subtitle": "La dérivée d'un polynôme ? On la fait terme par terme.",
+   "elements": [
+    {
+     "text": "Dériver un polynôme",
+     "size": 92,
+     "y": 470,
+     "t": 0.2,
+     "d": 1.2
+    },
+    {
+     "text": "en 30 secondes",
+     "size": 110,
+     "y": 620,
+     "t": 1.4,
+     "d": 0.8,
+     "color": "orange",
+     "underline": true
+    },
+    {
+     "text": "f(x) = 3x² − 5x + 2",
+     "size": 120,
+     "y": 1000,
+     "t": 2.4,
+     "d": 1.4,
+     "highlight": "sun"
+    },
+    {
+     "text": "Niveau 1re",
+     "size": 40,
+     "y": 1240,
+     "t": 3.2,
+     "d": 0.4,
+     "font": "sans",
+     "color": "green",
+     "write": false
+    }
+   ]
+  },
+  {
+   "duration": 6.0,
+   "subtitle": "Les 3 règles à connaître par cœur.",
+   "elements": [
+    {
+     "text": "Les 3 règles",
+     "size": 90,
+     "y": 420,
+     "t": 0.1,
+     "d": 0.6,
+     "color": "orange",
+     "underline": true
+    },
+    {
+     "text": "x²  devient  2x",
+     "size": 100,
+     "y": 640,
+     "t": 0.8,
+     "d": 1.2
+    },
+    {
+     "text": "x  devient  1",
+     "size": 100,
+     "y": 850,
+     "t": 2.2,
+     "d": 1.0
+    },
+    {
+     "text": "un nombre seul  devient  0",
+     "size": 80,
+     "y": 1060,
+     "t": 3.4,
+     "d": 1.4,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "duration": 6.5,
+   "subtitle": "On dérive chaque morceau, puis on recolle.",
+   "elements": [
+    {
+     "text": "Terme par terme",
+     "size": 90,
+     "y": 420,
+     "t": 0.1,
+     "d": 0.6,
+     "color": "orange",
+     "underline": true
+    },
+    {
+     "text": "3x²  donne  3 × 2x = 6x",
+     "size": 82,
+     "y": 640,
+     "t": 0.8,
+     "d": 1.6
+    },
+    {
+     "text": "−5x  donne  −5",
+     "size": 100,
+     "y": 850,
+     "t": 2.6,
+     "d": 1.1
+    },
+    {
+     "text": "+2  donne  0",
+     "size": 100,
+     "y": 1060,
+     "t": 3.9,
+     "d": 1.0,
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "duration": 6.0,
+   "subtitle": "Et voilà la dérivée ! À toi maintenant : dérive g(x) en commentaire.",
+   "elements": [
+    {
+     "text": "Résultat",
+     "size": 90,
+     "y": 420,
+     "t": 0.1,
+     "d": 0.6,
+     "color": "orange",
+     "underline": true
+    },
+    {
+     "text": "f'(x) = 6x − 5",
+     "size": 140,
+     "y": 680,
+     "t": 0.8,
+     "d": 1.4,
+     "color": "red",
+     "box": true
+    },
+    {
+     "text": "À toi :",
+     "size": 80,
+     "y": 950,
+     "t": 2.8,
+     "d": 0.6,
+     "color": "orange"
+    },
+    {
+     "text": "g(x) = 4x² + 3x − 7",
+     "size": 100,
+     "y": 1120,
+     "t": 3.4,
+     "d": 1.4
+    }
+   ]
+  },
+  {
+   "duration": 6.0,
+   "style": "bilan",
+   "fade_in": 0.3,
+   "elements": [
+    {
+     "text": "Besoin d'aide en maths ?",
+     "size": 84,
+     "color": "white",
+     "y": 560,
+     "t": 0.2,
+     "d": 0.5,
+     "write": false,
+     "pop": true
+    },
+    {
+     "text": "BILAN GRATUIT",
+     "size": 130,
+     "color": "sun",
+     "y": 760,
+     "t": 0.8,
+     "d": 0.5,
+     "write": false,
+     "pop": true
+    },
+    {
+     "text": "30 minutes, sans engagement",
+     "font": "sans",
+     "size": 44,
+     "color": "white",
+     "y": 900,
+     "t": 1.2,
+     "d": 0.4,
+     "write": false
+    },
+    {
+     "text": "Saint-Laurent • Mana • visio",
+     "font": "sans",
+     "size": 48,
+     "color": "sun",
+     "y": 1040,
+     "t": 1.6,
+     "d": 0.4,
+     "write": false
+    },
+    {
+     "text": "Écris BILAN sur WhatsApp",
+     "size": 80,
+     "color": "white",
+     "y": 1240,
+     "t": 2.2,
+     "d": 0.5,
+     "write": false,
+     "pop": true
+    },
+    {
+     "text": "06 94 96 86 78",
+     "size": 110,
+     "color": "sun",
+     "y": 1390,
+     "t": 2.6,
+     "d": 0.5,
+     "write": false,
+     "pop": true
+    }
+   ]
+  }
+ ]
+}
